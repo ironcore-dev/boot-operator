@@ -9,11 +9,11 @@ metadata:
     app.kubernetes.io/created-by: ipxe-operator
   name: ipxebootconfig-sample
 spec:
-  systemUUID: "1234"
-  systemIP: "10.0.0.2" 
+  systemUUID: "123e4567-e89b-12d3-a456-426614174000"
+  systemIPs:
+  - "10.0.0.2"
   ignitionSecretRef:
     name: ignition-sample
-  image: gardenlinux:latest
   kernelURL: "10.0.0.1/ipxe/rootfs.vmlinuz"
   initrdURL: "10.0.0.1/ipxe/rootfs.initrd"
   squashfsURL: "10.0.0.1/ipxe/root.squashfs"
