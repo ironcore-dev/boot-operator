@@ -58,9 +58,8 @@ metadata:
 spec:
   ignitionSecretRef:
     name: ignition-http-sample
-    namespace: boot-operator-system
   systemUUID: "generate-this-uuid"
-  systemIPs:
+  networkIdentifiers:
     - "1.1.1.1"
     - "ip/mac-address-of-interfaces"
   ukiURL: "http://[your-server-ip-or-domain]/httpboot/test-uki.efi"

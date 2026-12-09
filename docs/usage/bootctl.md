@@ -5,7 +5,7 @@
 Install the `bootctl` CLI from source without cloning the repository. Requires [Go](https://go.dev) to be installed.
 
 ```bash
-go install https://github.com/ironcore-dev/boot-operator/cmd/bootctl@latest
+go install github.com/ironcore-dev/boot-operator/cmd/bootctl@latest
 ```
 
 ## Commands
